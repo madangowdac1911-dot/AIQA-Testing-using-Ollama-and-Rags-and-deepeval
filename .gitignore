@@ -1,0 +1,12 @@
+.deepeval/
+.env
+.env.*
+.venv314/
+.venv312/
+.venv/
+myenv315/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+chroma_db/
